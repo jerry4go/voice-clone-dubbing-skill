@@ -1,0 +1,5 @@
+name: "voice_clone_dubbing_skill"
+title: "Voice Clone Dubbing（克隆音色配音）"
+description: "Clone a person's voice from a short sample and re-dub an existing video sentence by sentence with timbre-consistency checks before delivery."
+category: "Work and knowledge"
+include_in_prompt: false
